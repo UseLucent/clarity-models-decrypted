@@ -1,1 +1,1 @@
-everytime they make or upload new models at runtime itll always need to be decrypted so i made a shit bat file in 3 seconds after decrypting 2 strings and here we are | everytime they update ill decrypt and reupload :)
+everytime they make or upload new models at runtime itll always need to be decrypted so i made a shit bat file in 3 seconds after decrypting 2 strings and here we are | everytime they update ill decrypt and reupload :) this is ver Clarity Makcu V2.9.1 - Paid lol
